@@ -1,0 +1,6 @@
+{
+  "name": "UDCPR Planner",
+  "description": "A complete calculation and project management tool for Maharashtra's Unified Development Control and Promotion Regulations (UDCPR 2020), featuring FSI, setbacks, margins, and parking calculators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
